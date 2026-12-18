@@ -10,4 +10,6 @@ In **Compare**, select a packet to inspect its outcome. All eight RTL cases incl
 
 The channel and receiver controls offer settings where a matching recording exists. Display settings operate on the saved plots. The clean link includes four recorded FFT sizes. **Explore chain** opens the selected wiring for local validation and JSON export. Arbitrary parameter combinations and edited chains require a local RadioLab runtime.
 
+A second demo, **wlansync declared chain** (the Demo menu, or open `index.html#declared`), plays five synthetic recordings of a declared chain: the synchronisation front end of an 802.11 receiver as coarse stages, each view shown as the chain's public tier sent it. They are labelled "model replay (recorded)": model runs, with no board or RTL run claimed. The chain's L0 model and HLS C++ are a tutorial in the Python2HLS project's own repository.
+
 The frontend is distributed under [Apache 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.
